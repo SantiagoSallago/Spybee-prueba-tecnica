@@ -1,0 +1,115 @@
+.contenedor{
+    width: 100%;
+    height: 75%;
+    flex-shrink: 0;
+    overflow-y: scroll;
+}
+
+.items {
+    background: #FBFBFC;
+    color: black;
+    display: flex;
+    list-style: none;
+    margin: 0;
+    border: 1px solid #F5F5F5;
+    width: auto;
+    height: 14%;
+}
+
+.spacetitle {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+}
+
+.spaceplan {
+
+    width: 4%;
+    height: auto;;
+    margin-right: 3rem;
+    display: flex;
+    align-self: center;
+    justify-content: center;
+}
+
+.li {
+    width: auto;
+    height: 10%;
+}
+.li:hover{
+    border-left: 1px solid red;
+}
+
+.active {
+    background: #DCF0DC;
+    color: #6BB17E;
+    border-radius: 10px;
+}
+
+.suspended {
+    background: #f1ff3187;
+    color: #878a01;
+    border-radius: 10px;
+}
+
+.inactive {
+    background: #fc0b0b87;
+    color: #f7c882;
+    border-radius: 10px;
+}
+
+.big {
+    background: #7D7D7D;
+    color: #FFFFFF;
+    border-radius: 10px;
+}
+
+.small {
+    background: #C35A00;
+    color: #FFFFFF;
+    border-radius: 10px;
+}
+
+.spacestatus {
+    width: 11%;
+    height: auto;
+    display: flex;
+    align-self: center;
+    justify-content: center;
+}
+
+.spaceuser {
+    width: 20%;
+
+    display: flex;
+    justify-content: center;
+}
+
+.ul {
+    width: 30%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.pagination{
+    width: auto;
+    display: flex;
+    justify-content: center;
+    color: black;
+}
+.pagination_button{
+    width: 10%;
+    height: 100%;
+    background: #FDC40E;
+    border-radius: 5px;
+    border: 1px solid #FDC40E;
+}
+.pagination_button:hover{
+    border: 1px solid black;
+
+}
+
+.span{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}

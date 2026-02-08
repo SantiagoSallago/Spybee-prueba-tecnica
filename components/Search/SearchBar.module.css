@@ -1,0 +1,12 @@
+.input{
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 6px;
+    height: 30%;
+    border: 2px solid #ccc;
+}
+.input:focus{
+    outline: none;
+    border:2px solid #FDC40E;
+
+}
