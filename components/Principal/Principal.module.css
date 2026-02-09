@@ -155,6 +155,7 @@
 .map_wrapper {
   width: 95vw;
   height: 40vh;
+  border-radius: 20px;
   position: relative;
   overflow: auto; 
 }
