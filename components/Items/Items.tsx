@@ -9,7 +9,7 @@ interface Props {
 }
 
 export const Items = ({ sortBy }: Props) => {
-  const { projects, search, setSelectedProject } = useProjectStore(); 
+  const { projects, search, setSelectedProject } = useProjectStore();
   const [page, setPage] = useState(1);
 
   const itemsPerPage = 10;
@@ -60,23 +60,25 @@ export const Items = ({ sortBy }: Props) => {
           <li className={styles.spacetitle}>{p.title}</li>
           <li
             className={`${styles.spaceplan} ${p.projectPlanData.plan === "big"
-                ? styles.big
-                : p.projectPlanData.plan === "small"
-                  ? styles.small
-                  : ""
+              ? styles.big
+              : p.projectPlanData.plan === "small"
+                ? styles.small
+                : ""
               }`}
           >
             {p.projectPlanData.plan}
           </li>
           <li
-            className={`${styles.spacestatus} ${p.status === "active"
-                ? styles.active
-                : p.status === "suspended"
-                  ? styles.suspended
-                  : styles.inactive
-              }`}
+            className={`${styles.spacestatus} `}
           >
-            {p.status}
+            <span className={p.status === "active"
+              ? styles.active
+              : p.status === "suspended"
+                ? styles.suspended
+                : styles.inactive
+              }>
+              {p.status}
+            </span>
           </li>
           <li className={styles.spaceuser}>{p.users[0].name}</li>
           <li className={styles.spaceitems}>

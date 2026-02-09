@@ -29,12 +29,14 @@
 .p {
     margin-left: 1%;
     background: #E8E8E8;
-    height: 20%;
+    height: auto;
     text-align: center;
     width: auto;
     border-radius: 10px;
     color: #3B3C3E;
     font-size: 0.8rem;
+     padding-left: 0.4rem;
+    padding-right: 0.4rem;
 }
 
 .home_text {
@@ -65,7 +67,7 @@
 }
 
 .icon_filter {
-    width: 15%;
+    width: 20%;
     display: flex;
     justify-content: center;
     height: 100%;
@@ -111,7 +113,12 @@
     height: 50%;
     justify-content: space-evenly;
     background: #FDC40E;
+    border: 1px solid #FDC40E;
+  
     border-radius: 5px;
+}
+.button_create:hover{
+    border: 1px solid black;
 }
 
 .spanbutton {

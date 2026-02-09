@@ -11,9 +11,12 @@
     display: flex;
     list-style: none;
     margin: 0;
-    border: 1px solid #F5F5F5;
+    border: 2px solid #F5F5F5;
     width: auto;
     height: 14%;
+}
+.items:hover{
+    border-left: 2px solid #F57300;
 }
 
 .spacetitle {
@@ -44,18 +47,25 @@
     background: #DCF0DC;
     color: #6BB17E;
     border-radius: 10px;
+    width: auto;
+    padding-left: 0.4rem;
+    padding-right: 0.4rem;
 }
 
 .suspended {
     background: #f1ff3187;
     color: #878a01;
     border-radius: 10px;
+     padding-left: 0.4rem;
+    padding-right: 0.4rem;
 }
 
 .inactive {
     background: #fc0b0b87;
     color: #f7c882;
     border-radius: 10px;
+     padding-left: 0.4rem;
+    padding-right: 0.4rem;
 }
 
 .big {
